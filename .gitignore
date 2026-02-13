@@ -1,0 +1,60 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+venv/
+env/
+ENV/
+
+# Environment variables (IMPORTANT - contains API keys!)
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# Data files (if you have large datasets)
+data/raw/*
+data/processed/*
+*.csv
+*.json
+*.parquet
+
+# ChromaDB local storage (if applicable)
+chroma_data/
+*.sqlite3
+*.db
+
+# Logs
+logs/
+*.log
+
+# Model files (if you download large models locally)
+models/
+*.bin
+*.pt
+*.pth
+
+# Temporary files
+tmp/
+temp/
+*.tmp
